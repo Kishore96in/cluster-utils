@@ -1,6 +1,6 @@
 #TODO: to make things shell-independent, may make sense to just package each function as an individual bash script (but need to figure out how to reuse code in that case).
 
-#NOTE: must be sourced after either of {pbs,slurm}/submission.sh
+#NOTE: must be sourced after either of schedulers/{pbs,slurm}/submission.sh
 
 function sub {
 	#Submit jobs given a set of directories as arguments

@@ -4,14 +4,15 @@ To use these,
 1. clone the repository at, say, `~/.software/cluster-utils/`; and
 2. depending on the scheduler available, add one of the following to your `~/.bash_profile`.
 
-You may also want to source, e.g., `extensions/pencil.sh`.
+You may also want to source, e.g., `extensions/pencil.sh` (AFTER sourcing the
+scheduler-specific files mentioned below)
 
 ## PBS
 ```
 _job_script_name="job.pbs"
 _cluster_utils_location="$HOME/.software/cluster-utils"
-. "$_cluster_utils_location"/bash/pbs/monitoring.sh
-. "$_cluster_utils_location"/bash/pbs/submission.sh
+. "$_cluster_utils_location"/bash/schedulers/pbs/monitoring.sh
+. "$_cluster_utils_location"/bash/schedulers/pbs/submission.sh
 . "$_cluster_utils_location"/bash/submission_common.sh
 ```
 
@@ -19,8 +20,8 @@ _cluster_utils_location="$HOME/.software/cluster-utils"
 ```
 _job_script_name="job.sh"
 _cluster_utils_location="$HOME/.software/cluster-utils"
-. "$_cluster_utils_location"/bash/slurm/monitoring.sh
-. "$_cluster_utils_location"/bash/slurm/submission.sh
+. "$_cluster_utils_location"/bash/schedulers/slurm/monitoring.sh
+. "$_cluster_utils_location"/bash/schedulers/slurm/submission.sh
 . "$_cluster_utils_location"/bash/submission_common.sh
 ```
 
