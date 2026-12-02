@@ -1,3 +1,5 @@
+Bash aliases and functions which provide a unified interface to PBS and SLURM.
+
 # Installation
 
 To use these,
