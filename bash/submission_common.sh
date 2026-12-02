@@ -38,3 +38,10 @@ function subh {
 	local _submit_batch="$_submit_batch_orig $_submit_batch_held_flag"
 	sub "$@"
 }
+
+function sub_custom_script {
+	# First argument is the name of the job script to submit; following arguments are directories
+	local _job_script_name="$1"
+	shift
+	sub "$@"
+}
