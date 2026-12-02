@@ -44,6 +44,7 @@ _cluster_utils_location="$HOME/.software/cluster-utils"
 - `jrls $job_id`: release a held job
 - `sub $job_dir_1 $job_dir_2`: submit jobs, one job for each given directory
 - `subh $job_dir_1 $job_dir_2`: submit jobs in a held state
+- `sub_custom_script postprocessing.sh $job_dir_1 $job_dir_2`: submit the script `postprocessing.sh` in each given directory
 
 ### Pencil-code-specific
 - `pc_stop $job_id_1 $job_id_2`
