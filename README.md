@@ -4,6 +4,8 @@ To use these,
 1. clone the repository at, say, `~/.software/cluster-utils/`; and
 2. depending on the scheduler available, add one of the following to your `~/.bash_profile`.
 
+You may also want to source, e.g., `extensions/pencil.sh`.
+
 ## PBS
 ```
 _job_script_name="job.pbs"
